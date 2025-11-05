@@ -2,6 +2,7 @@
 
 
 ℹ️ About 
+
 Automatically updates webshop inventory levels from a remote FTP server via the webshop API.
 
 
