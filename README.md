@@ -1,5 +1,7 @@
 # StockUpdater-FTP-to-API-
 
+ℹ️ About 
+Automatically updates webshop inventory levels from a remote FTP server via the webshop API.
 
 🧩 Tech stack
 
@@ -18,7 +20,7 @@ Node.js – backend logic
 FTP / FTPS – supplier data access
 
 
-🌐 Architectur
+🌐 Architecture
 
 FTP Server → AWS Lambda → AWS S3 → Shopify GraphQL API
              ↑
