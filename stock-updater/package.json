@@ -1,0 +1,19 @@
+{
+  "name": "stock-updater",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@shopify/shopify-api": "^11.12.0",
+    "axios": "^1.8.2",
+    "basic-ftp": "^5.0.5",
+    "dotenv": "^16.4.7",
+    "ftp-client": "^0.2.0"
+  }
+}
