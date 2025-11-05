@@ -2,6 +2,7 @@
 
 
 🧩 Tech stack
+
 AWS Lambda – serverless automation
 
 AWS EventBridge – scheduled Lambda triggers
