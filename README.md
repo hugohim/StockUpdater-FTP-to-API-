@@ -18,7 +18,8 @@ Node.js – backend logic
 FTP / FTPS – supplier data access
 
 
-🌐 Architecture
+🌐 Architectur
+
 FTP Server → AWS Lambda → AWS S3 → Shopify GraphQL API
              ↑
      (Scheduled by EventBridge)
