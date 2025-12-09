@@ -93,7 +93,7 @@ async function getInventoryQuantities(inventoryItemId) {
   });
 if (!res.data.data.inventoryItem) {
   console.error("InventoryItem not found:", inventoryItemId);
-  console.error("Hela svaret:", JSON.stringify(res.data, null, 2));
+  console.error("Reply: ", JSON.stringify(res.data, null, 2));
   throw new Error("InventoryItem not found");
 }
 
